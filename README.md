@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi there! 👋 I'm Tasnin Akter
 
-<!--
-**tasninak17-CSE/tasninak17-CSE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 About Me
+- Undergraduate Student in Computer Science & Engineering
+- Green University of Bangladesh
+- Passionate about Programming, Technology, and Problem-Solving
+- Interested in Software Development and Continuous Learning
 
-Here are some ideas to get you started:
+### 💻 Technical Skills
+- Programming Language: C
+- Currently strengthening my programming fundamentals
+- Learning Data Structures and Algorithms
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 Currently Learning
+- C Programming
+- Functions and Recursion
+- Arrays, Strings, and Pointers
+- Data Structures and Algorithms
+
+### 🎯 Goals
+- Improve my problem-solving skills
+- Build practical programming projects
+- Explore new technologies
+- Become a skilled Software Engineer
+
+### 🤝 Connect With Me
+- GitHub: [@tasninak17-CSE](https://github.com/tasninak17-CSE)
+
+---
+⭐ Thanks for visiting my profile!
